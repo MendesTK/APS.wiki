@@ -8,7 +8,7 @@ Realizar o cadastro de cursos no sistema.
 1. Secretária
 
 ### PRÉ-CONDIÇÕES
-1. Ter realizado CDU [Cadastrar Disciplina](Cadastrar-Curso)
+1. Ter realizado CDU [Cadastrar Disciplina](Cadastrar-Disciplina)
 
 ### FLUXO PRINCIPAL
 1. {Passo 1}
