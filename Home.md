@@ -8,4 +8,4 @@
 
 [Cadastro de Professores](Cadastrar-Professores)
 
-[Cadastro de Cursos](Cadastrar-Cursos)
+[Cadastro de Cursos](Cadastrar-Curso)
