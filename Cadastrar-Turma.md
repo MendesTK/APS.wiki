@@ -27,11 +27,6 @@ Efetuar cadastro de turmas no sistema.
 2. Sistema valida RN1
 3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres"
 
-**Alternativa ao passo 3 - {Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
 ### ESTRUTURA DE DADOS
 **TURMA**
 1. NOME
