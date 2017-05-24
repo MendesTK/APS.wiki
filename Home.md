@@ -4,7 +4,7 @@
 
 [Cadastro de Disciplinas](Cadastrar-Disciplina)
 
-[Cadastro de Turmas](Cadastrar-Turmas)
+[Cadastro de Turmas](Cadastrar-Turma)
 
 [Cadastro de Professores](Cadastrar-Professores)
 
