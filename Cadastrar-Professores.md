@@ -1,40 +1,31 @@
 ### NOME
-{Nome do caso de uso}
+Cadastro de Professores
 
 ### DESCRIÇÃO
-{Descrição de caso de uso}
+Efetuar o cadastro dos professores no sistema.
 
 ### ATORES
-1. {Ator 1}
-2. {Ator 2}
+1. Secretária
 
 ### PRÉ-CONDIÇÕES
-1. {Pré-condição 1}
-2. {Pré-condição 2}
+1. Ter realizado CDU [Cadastro de Disciplinas](Cadastrar-Disciplina)
 
 ### FLUXO PRINCIPAL
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-### FLUXOS ALTERNATIVOS
-**Alternativa ao passo 1 - {Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-**Alternativa ao passo 3 - {Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+1. Acessar o link "Cadastrar Professor"
+2. Sistema abre a tela de cadastro
+3. Usuário preenche as informações necessárias
+4. Usuário clica no botão "Salvar"
+5. Sistema válida regra de negócio (RN1, RN2)
 
 ### ESTRUTURA DE DADOS
-**{Entidade 1}**
-1. {Campo 1}
-2. {Campo 2}
-3. {Campo 3}
+**PROFESSOR**
+1. Nome
+2. CPF
+3. RG
+4. Endereço
+5. Disciplina exercida pelo professor
+6. Turno(s)
 
 ### REGRA DE NEGÓCIO
-1. {Regra 1}
-2. {Regra 2}
-3. {Regra 3}
+1. RN1 - Validar CPF do professor.
+2. RN2 - Disciplina exercida pelo professor deve estar cadastrada no sistema.
