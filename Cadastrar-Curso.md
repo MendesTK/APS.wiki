@@ -11,9 +11,7 @@ Realizar o cadastro de cursos no sistema.
 1. Ter realizado CDU [Cadastrar Disciplina](Cadastrar-Disciplina)
 
 ### FLUXO PRINCIPAL
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+1. Acessar o link "Cadastro de Cursos".
 
 ### FLUXOS ALTERNATIVOS
 **Alternativa ao passo 1 - {Passo 1}**
