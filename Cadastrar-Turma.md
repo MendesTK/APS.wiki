@@ -42,5 +42,3 @@ Efetuar cadastro de turmas no sistema.
 
 ### REGRA DE NEGÓCIO
 1. RN1 - Validar nome da turma (tamanho mínimo, não permitir duplicado)
-2. RN2 - 
-3. {Regra 3}
