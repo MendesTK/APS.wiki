@@ -18,7 +18,7 @@ Efetuar cadastro de alunos no sistema.
 5. Sistema válida (RN1, RN2)
 
 ### FLUXOS ALTERNATIVOS
-**Alternativa ao passo 5 - {Passo 5}**
+**Alternativa ao passo 5**
 1. Sistema válida o CEP do endereço informado
 
 ### ESTRUTURA DE DADOS
