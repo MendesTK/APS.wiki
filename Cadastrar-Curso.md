@@ -21,7 +21,7 @@ Realizar o cadastro de cursos no sistema.
 8. Sistema exibe mensagem "Curso cadastrado com sucesso"
 
 ### FLUXOS ALTERNATIVOS
-**Alternativa ao passo 7 - {Passo 7}**
+**Alternativa ao passo 7**
 1. Sistema válida as disciplinas informadas.
 
 ### ESTRUTURA DE DADOS
