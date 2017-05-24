@@ -11,27 +11,24 @@ Realizar o cadastro de cursos no sistema.
 1. Ter realizado CDU [Cadastrar Disciplina](Cadastrar-Disciplina)
 
 ### FLUXO PRINCIPAL
-1. Acessar o link "Cadastro de Cursos".
+1. Acessar o link "Cadastro de Cursos"
+2. Sistema exibe os cursos já cadastrados
+3. Usuário clica em "Cadastrar"
+4. Sistema abre a tela de cadastro
+5. Usuário preenche as informações necessárias
+6. Usuário clica no botão "Salvar"
+7. Sistema válida regra de negócio (RN1)
+8. Sistema exibe mensagem "Curso cadastrado com sucesso"
 
 ### FLUXOS ALTERNATIVOS
-**Alternativa ao passo 1 - {Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-**Alternativa ao passo 3 - {Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+**Alternativa ao passo 7 - {Passo 7}**
+1. Sistema válida as disciplinas informadas.
 
 ### ESTRUTURA DE DADOS
-**{Entidade 1}**
-1. {Campo 1}
-2. {Campo 2}
-3. {Campo 3}
+**CURSO**
+1. Nome
+2. Disciplinas
 
 ### REGRA DE NEGÓCIO
-1. {Regra 1}
-2. {Regra 2}
-3. {Regra 3}
+1. RN1 - É obrigatório informar as disciplinas do curso
 
