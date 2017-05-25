@@ -1,11 +1,11 @@
 ### CADASTROS
 
-[Cadastro de Alunos](Cadastrar-Alunos)
+* [Cadastro de Alunos](Cadastrar-Alunos)
+* [Cadastro de Disciplinas](Cadastrar-Disciplina)
+* [Cadastro de Turmas](Cadastrar-Turma)
+* [Cadastro de Professores](Cadastrar-Professores)
+* [Cadastro de Cursos](Cadastrar-Curso)
 
-[Cadastro de Disciplinas](Cadastrar-Disciplina)
+### ACADÊMICO
 
-[Cadastro de Turmas](Cadastrar-Turma)
-
-[Cadastro de Professores](Cadastrar-Professores)
-
-[Cadastro de Cursos](Cadastrar-Curso)
+* [Enturmação do Aluno](Enturmar-Aluno)
