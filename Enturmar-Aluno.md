@@ -27,10 +27,10 @@ Efetua enturmação de alunos em turmas disponíveis
 12. Sistema atualiza listagem de turmas com contadores
 
 ### FLUXOS ALTERNATIVOS
-**Alternativa ao passo 1 - {Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+**Alternativa ao passo 9 - {Validação da RN1}**
+1. Usuário seleciona mais alunos do que o permitido no cadastro da turma
+2. Sistema exibe mensagem "Turma no limite da capacidade"
+3. Sistema não efetua enturmação
 
 **Alternativa ao passo 3 - {Passo 3}**
 1. {Passo 1}
