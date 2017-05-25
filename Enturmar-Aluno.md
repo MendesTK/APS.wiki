@@ -21,9 +21,10 @@ Efetua enturmação de alunos em turmas disponíveis
 6. Sistema mostra os alunos aptos  a fazer parte da turma
 7. Usuário seleciona aluno(s) a serem enturmados
 8. Usuário clica em "Enturmar"
-9. Sistema atualiza listagem de alunos na turma
-10. Usuário seleciona opção "Finalizar"
-11. Sistema atualiza listagem de turmas com contadores
+9. Sistema valida regras de negócio (RN1, RN2, RN3) 
+10. Sistema atualiza listagem de alunos na turma
+11. Usuário seleciona opção "Finalizar"
+12. Sistema atualiza listagem de turmas com contadores
 
 ### FLUXOS ALTERNATIVOS
 **Alternativa ao passo 1 - {Passo 1}**
@@ -37,13 +38,14 @@ Efetua enturmação de alunos em turmas disponíveis
 3. {Passo 3}
 
 ### ESTRUTURA DE DADOS
-**{Entidade 1}**
-1. {Campo 1}
-2. {Campo 2}
-3. {Campo 3}
+**ENTURMAÇÃO**
+1. [Aluno](Cadastrar-Alunos)
+2. [Turma](Cadastrar-Turmas)
+3. Data/Hora
+4. Usuário
 
 ### REGRA DE NEGÓCIO
-1. {Regra 1}
-2. {Regra 2}
-3. {Regra 3}
+1. RN1 - Validar número máximo de alunos por turma
+2. RN2 - Não permitir enturmação de aluno com pendência na biblioteca
+3. RN2 - Não permitir enturmação de aluno com pendência financeira
 
