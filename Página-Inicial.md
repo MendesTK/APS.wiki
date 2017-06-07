@@ -1,4 +1,4 @@
-### CADASTROS
+## CADASTROS
 
 * [Cadastro de Alunos](Cadastrar-Alunos)
 * [Cadastro de Disciplinas](Cadastrar-Disciplina)
@@ -6,17 +6,17 @@
 * [Cadastro de Professores](Cadastrar-Professores)
 * [Cadastro de Cursos](Cadastrar-Curso)
 
-### ACADÊMICO
+## ACADÊMICO
 
 * [Enturmação do Aluno](Enturmar-Aluno)
 * [Cancelamento de Matrícula](Cancelar-Matricula)
 
-## Professor
+### Professor
 * [Cadastro de Notas](Cadastro-Notas)
 
-## Aluno
+### Aluno
 * [Consulta do Diário de Classe](Diario-Classe)
 
-### FINANCEIRO 
+## FINANCEIRO 
 
 * [Cadastro de Bolsa de Estudo para Alunos](Cadastro-Bolsa)
