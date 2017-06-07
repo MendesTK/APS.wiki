@@ -16,7 +16,7 @@
 * [Cadastro de Notas](Cadastro-Notas)
 
 ### Aluno
-* [Consulta do Diário de Classe](Diario-Classe)
+* [Consulta do Diário de Classe](Consulta-do-Diário-de-Classe)
 
 ## FINANCEIRO 
 
