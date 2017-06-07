@@ -9,6 +9,7 @@
 ## ACADÊMICO
 
 * [Enturmação do Aluno](Enturmar-Aluno)
+* [Solicitação de Mudança de Turma](Mudanca-Turma)
 * [Cancelamento de Matrícula](Cancelar-Matricula)
 
 ### Professor
