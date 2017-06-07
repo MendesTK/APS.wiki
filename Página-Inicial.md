@@ -11,10 +11,10 @@
 * [Enturmação do Aluno](Enturmar-Aluno)
 * [Cancelamento de Matrícula](Cancelar-Matricula)
 
-# Professor
+## Professor
 * [Cadastro de Notas](Cadastro-Notas)
 
-# Aluno
+## Aluno
 * [Consulta do Diário de Classe](Diario-Classe)
 
 ### FINANCEIRO 
