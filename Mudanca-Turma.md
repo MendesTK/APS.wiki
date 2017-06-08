@@ -10,7 +10,7 @@ Realizar a transferência de enturmação de alunos já enturmados
 
 ### PRÉ-CONDIÇÕES
 1. Ter realizado CDU [Cadastrar Alunos](Cadastrar-Alunos)
-2. Ter realizado CDU [Cadastrar Turmas](Cadastrar-Turmas)
+2. Ter realizado CDU [Cadastrar Turmas](Cadastrar-Turma)
 3. Ter realizado CDU [Enturmação do Aluno](Enturmar-Aluno)
 
 ### FLUXO PRINCIPAL
