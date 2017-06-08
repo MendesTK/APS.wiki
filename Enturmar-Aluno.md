@@ -32,11 +32,6 @@ Efetua enturmação de alunos em turmas disponíveis
 2. Sistema exibe mensagem "Turma no limite da capacidade"
 3. Sistema não efetua enturmação
 
-**Alternativa ao passo 3 - {Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
 ### ESTRUTURA DE DADOS
 **ENTURMAÇÃO**
 1. [Aluno](Cadastrar-Alunos)
