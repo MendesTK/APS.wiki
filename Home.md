@@ -20,4 +20,4 @@
 
 ## FINANCEIRO 
 
-* [Cadastro de Bolsa de Estudo para Alunos](Cadastro-Bolsa)
+* [Cadastro de Bolsa de Estudo para Alunos](Cadastro-de-Bolsa-de-Estudo)
