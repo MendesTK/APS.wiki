@@ -14,28 +14,28 @@ Realizar a transferência de enturmação de alunos já enturmados
 3. Ter realizado CDU [Enturmação do Aluno](Enturmar-Aluno)
 
 ### FLUXO PRINCIPAL
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+1. Usuário pesquisa pelo aluno no sistema
+2. Usuário abre o cadastro do aluno selecionado
+3. Usuário seleciona opção "Mudança de Enturmação"
+4. Usuário preenche o motivo da mudança de enturmação
+5. Usuário pesquisa pelas turmas no sistema
+6. Usuário seleciona a nova turma do aluno
+7. Usuário clica em "Reenturmar"
+8. Sistema válida (RN1)
+9. Sistema exibe mensagem "Aluno pré-reenturmado com sucesso! Aguarde a aprovação da coordenação"
 
 ### FLUXOS ALTERNATIVOS
-**Alternativa ao passo 1 - {Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-**Alternativa ao passo 3 - {Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+**Alternativa ao passo 8 - {Validação da RN1}**
+1. Usuário não preenche o motivo da reenturmação
+2. Sistema exibe mensagem "É obrigatório informar o motivo da reenturmação"
+3. Sistema não reenturma o aluno
 
 ### ESTRUTURA DE DADOS
-**{Entidade 1}**
-1. {Campo 1}
-2. {Campo 2}
-3. {Campo 3}
+**REENTURMAÇÃO**
+1. Motivo da mudança da enturmação
+2. Aluno
+3. Nova turma
 
 ### REGRA DE NEGÓCIO
-1. {Regra 1}
-2. {Regra 2}
-3. {Regra 3}
+1. RN1 - É obrigatório informar o motivo da mudança de turma
+2. RN2 - O coordenador deve aprovar a reenturmação
